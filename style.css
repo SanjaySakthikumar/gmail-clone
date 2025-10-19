@@ -1,0 +1,84 @@
+.outbox{
+    background-color: aliceblue;
+    padding: 10px;
+    justify-items: center;
+    border-radius: 30px;
+}
+
+.outbox button:hover{
+    background-color: aliceblue;
+}
+
+
+.type{
+    margin: 5px;
+    padding: 10px;
+    width: 100%;
+}
+
+.type input{
+    margin: 5px;
+    width: 50%;
+    height: 30px;
+    margin-left: 25%;
+    border-radius: 20px;
+    padding: 5px;
+}
+.type button{
+    margin-left: 4px;
+    height: 30px;
+    margin-left: 48%;
+    margin-top: 10px;
+    border-radius: 20px;
+}
+
+#container{
+    color: red;
+    margin-left: 45%;
+}
+
+
+
+.loggedin{
+    position: relative;
+    left: 500px;
+    top: 300px;
+    font-weight: bolder;
+    z-index: 2;
+    color: white;
+    width: fit-content;
+}
+.image{
+    width: 100%;
+    height: 100%;
+    position:absolute;
+}
+.navbar{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 10px;
+    height: 100px;
+    background-color: rgb(74, 74, 128);
+    
+}
+.navbar1{
+    display: flex;
+    gap: 10px;
+    margin-right: 10px;
+    font-size: large;
+    color: white
+}
+.navbar p:hover{
+    text-decoration: underline;
+    cursor: pointer;
+}
+
+.footer{
+    background-color: rgb(74, 74, 128);
+    height: 320px;
+    color: white;
+    align-content: center;
+    justify-items: center;
+}
+
